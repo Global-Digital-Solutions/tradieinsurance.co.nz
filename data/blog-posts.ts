@@ -220,86 +220,79 @@ If you are not sure your current policy matches the work you are doing now, <a h
   {
     slug: 'tool-insurance-nz-guide',
     title: 'Tradie Tool Insurance: How to Protect Your Equipment',
-    excerpt: 'Your tools are your livelihood. Here is everything you need to know about insuring your tools and equipment as an tradie.',
+    excerpt: 'Your tools are your livelihood. How tools cover works, what theft conditions in a published policy wording actually say, and the checks to make before you rely on it.',
     category: 'Guide',
-    readTime: '5 min read',
-    date: '2026-04-18',
+    readTime: '6 min read',
+    date: '2026-11-30',
     author: 'TradieInsurance Editorial',
     image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80',
-    content: `## Why Tool Insurance Matters for NZ Tradies
+    content: `## Why Tool Insurance Matters
 
-Your tools are not just equipment — they are the foundation of your income. A stolen or damaged toolbox can mean days or weeks of lost work while you replace what you need. Without insurance, that loss comes straight out of your pocket.
+Your tools are the foundation of your income. A stolen or damaged toolbox can mean days or weeks of lost work while you replace what you need, and without cover that cost comes straight out of your pocket.
 
-Tool theft from utes and vans is a persistent problem across the country. A single theft can involve thousands — sometimes tens of thousands — of dollars of tools. Insurance means you can replace them quickly and get back to work.
+Tools are usually insured as part of a business package rather than as a stand-alone policy. The examples in this guide come from one insurer's published wordings, read in November 2026: Vero's <a href="https://www.vero.co.nz/documents/business/businessplan-policy-wording-2024.pdf" target="_blank" rel="noopener" class="text-orange-700 underline">BusinessPlan policy wording</a> (July 2024) and the <a href="https://www.vero.co.nz/documents/business/tradies-insurance-endorsement-07-24.pdf" target="_blank" rel="noopener" class="text-orange-700 underline">Tradies Endorsement</a> that Vero's <a href="https://www.vero.co.nz/business-insurance/tradies-insurance.html" target="_blank" rel="noopener" class="text-orange-700 underline">Tradies Insurance page</a> describes as an extension of that policy. Other insurers word their cover differently, so always read your own schedule and wording.
 
-## What Does Tool Insurance Cover?
+## What Tool Cover Usually Includes
 
-A standard NZ tools and equipment insurance policy typically covers:
+Tools are normally insured under the material damage section of a business policy, which covers damage to insured property during the period of insurance. Vero's Tradies Insurance page says the package will "replace or repair your tools" and notes that tools can be stolen, damaged or lost, especially when you are on the move.
 
-- **Theft:** Including forced entry into locked vehicles or storage areas
-- **Accidental damage:** Dropping tools, equipment malfunction, or damage during transport
-- **Mysterious disappearance:** Where tools cannot be found and there is no explanation — though some insurers have restrictions on this
-- **Malicious damage:** Vandalism to your tools or equipment
+The detail sits in the wording. Three areas cause most surprises at claim time:
 
-## Where Is Cover Typically Provided?
+- Theft, which many wordings exclude in general and then put back for specific situations.
+- Unexplained disappearance, where a tool is simply gone with no sign of theft.
+- Where the tools were when the loss happened.
 
-Most policies cover your tools:
+## How Theft Cover Is Written
 
-- In your vehicle (with some conditions around security requirements)
-- On job sites
-- At your home or workshop
-- In transit between locations
+Vero's BusinessPlan wording shows how this works. Its criminal acts and disappearance exclusion removes cover for theft and for unexplained disappearance. Automatic extensions then give back cover for theft in defined circumstances:
 
-Always check whether your policy covers tools in unlocked vehicles — many policies require the vehicle to be locked and in some cases may require tools to be in a locked storage box rather than loose in the tray.
+- The burglary extension covers theft accompanied by violent and forcible entry to or exit from an enclosed building, violence or the threat of violence to people, or violent and forcible entry to or exit from a securely locked motor vehicle or storage container. The wording describes such a container as a fully enclosed shipping container, portable shed or similar, or a container built into or secured to a vehicle.
+- A separate theft from locked vehicle extension covers theft following forcible entry to or exit from a securely locked motor vehicle, with an automatic limit of $10,000 that an optional extension can raise to the amount shown on the schedule.
 
-## New-for-Old vs Market Value
+Where the schedule shows the Tradies Endorsement, that locked vehicle extension is replaced with wider theft cover. The endorsement covers damage directly resulting from theft or attempted theft, except theft by you or your employees and theft by fraud or false pretence, and sets the excess at the higher of $2,500 or the theft excess on the schedule. It also treats tools as insured property even when they are away from the premises.
 
-This is one of the most important policy details to check. There are two main bases of settlement:
+In practice that means two questions for any tools policy: does theft from an unlocked ute, an open trailer or an open site count, and what excess will you carry if it happens?
 
-**New-for-old:** You receive the current cost to replace the tool with a new equivalent. This is the preferred option for tradies.
+## Where Your Tools Are Covered
 
-**Market value (indemnity):** You receive what the tool was worth at the time of loss, taking depreciation into account. A five-year-old drill that cost $400 might only be worth $150 on an indemnity basis.
+Tradies move between the yard, the ute and the job, so check the wording for each place your gear spends time. Points to look for:
 
-Always try to get new-for-old cover — the premium difference is usually modest.
+- Whether tools are covered away from your premises, and whether a schedule item or endorsement is needed for that.
+- Any requirement for a vehicle, container or building to be securely locked and fully enclosed.
+- Whether employees' own tools are included. The Tradies Endorsement extends Vero's employees' effects extension to include employees' tools, subject to that extension's terms.
+- Limits for property in transit. BusinessPlan's transit extension covers insured property in transit within New Zealand up to $25,000.
 
-## How Much Should You Insure Your Tools For?
+## Replacement or Indemnity Value
 
-A common mistake is under-insuring — setting a sum insured that does not reflect the actual cost to replace all your tools. Take an inventory:
+How a claim is settled matters as much as whether it is covered. Vero's wording offers reinstatement as an extension for property shown on the schedule as insured for reinstatement, which pays the cost of restoring property to a condition substantially the same as, but not better than, its condition when new. The Tradies Endorsement applies that reinstatement extension to tools automatically.
 
-1. List every tool and piece of equipment
-2. Look up the current replacement cost for each item
-3. Add them up — the total is your minimum sum insured
-4. Review annually as you add new tools
+Without a reinstatement basis, settlement is usually on an indemnity basis, which takes the age and condition of the item into account. Check your schedule to see which basis applies to your tools.
 
-Do not guess. An insurer may apply averaging (proportional reduction in a claim) if you are significantly under-insured at the time of a loss.
+## Setting the Right Sum Insured
 
-## High-Value Items and Limits
+The sum insured is the most the insurer will pay. Vero's wording says its liability will not exceed the total sum insured, and where sums insured are shown for separate items or categories, it will not exceed the sum insured for each. If your tools are under-insured, the shortfall is yours.
 
-Many policies have per-item limits — for example, a maximum of $2,000 for any single item unless specifically listed. If you have expensive specialist equipment (laser levels, rotary cutters, testing equipment), make sure they are either within the per-item limit or specifically listed on your policy.
+A simple way to set the figure:
 
-## Vehicle Security Requirements
+1. List every tool and piece of equipment, with serial numbers where they exist.
+2. Look up the current cost to replace each item new.
+3. Add them up, and check the total against your schedule.
+4. Review the list at each renewal and whenever you buy major gear.
 
-If you store tools in your vehicle, check the security requirements in your policy. Common conditions include:
+Keep photos and receipts somewhere other than the ute. They make a theft claim much simpler.
 
-- Vehicle must be locked when unattended
-- Tools must be stored out of sight (in a canopy, toolbox, or under a tonneau cover)
-- Some policies require an alarm or immobiliser
+## Reducing the Risk of a Claim
 
-Failing to meet security conditions at the time of theft can result in a claim being declined.
+- Lock the vehicle every time it is unattended, and keep tools out of sight.
+- Use a fully enclosed, lockable canopy, toolbox or container rather than an open tray or trailer.
+- Take expensive gear home overnight and over long breaks rather than leaving it on site.
+- Mark tools and record serial numbers.
 
-## How Much Does Tool Insurance Cost?
-
-Tool insurance premiums depend on the total value of your tools and your trade type. Rough benchmarks:
-
-- **Light tools package (under $5,000):** From NZ$15–$25/month
-- **Standard tools package ($5,000–$15,000):** From NZ$25–$50/month
-- **Heavy tools package ($15,000–$30,000+):** From NZ$50–$100/month
-
-Many tradies bundle tool cover with public liability and commercial vehicle insurance for a package deal that is more cost-effective than separate policies.
+Our guide to <a href="/blog/summer-shutdown-site-security-tradies-2026/" class="text-orange-700 underline">leaving your site safe and secure over the summer break</a> covers site security in more detail, and the <a href="/types/tools-equipment/" class="text-orange-700 underline">tools and equipment cover</a> page explains how this cover fits into a wider package.
 
 ## Getting the Right Tool Cover
 
-Talk to a specialist tradie insurance broker about your tool and equipment needs. A broker can access dedicated tools insurance products and bundle your cover for the best overall value.`,
+Tool cover is often bundled with public liability and commercial vehicle insurance. If you want your tools, vehicle and liability cover read against how you actually work, <a href="/contact/" class="text-orange-700 underline">Get a Quote</a> and have it reviewed.`,
   },
   {
     slug: 'tradie-vehicle-insurance-nz',
@@ -2814,6 +2807,85 @@ Our guides to <a href="/blog/tradie-vehicle-insurance-nz/" class="text-orange-70
 - Liability wordings such as Vero's leave towing accidents to the motor policy and exclude damage to hired property. Fines under the Act cannot be insured.
 
 If you hire plant or trailers regularly, or lend your own gear to other trades, it is worth having your liability, motor and tools cover read against how you actually work. <a href="/contact/" class="text-orange-700 underline">Get a Quote</a> and have it reviewed before the summer jobs start.`,
+  },
+  {
+    slug: 'summer-shutdown-site-security-tradies-2026',
+    title: 'Before the Summer Break: Leaving Your Site Safe and Secure',
+    excerpt: 'Many sites go quiet over Christmas and New Year. Here is WorkSafe\'s checklist for locking up, what the Health and Safety at Work Act still expects while nobody is on site, and how theft and site security terms in published policy wordings can shape a claim.',
+    category: 'Safety',
+    readTime: '7 min read',
+    date: '2026-11-30',
+    author: 'TradieInsurance Editorial',
+    image: 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=80',
+    content: `## A Quiet Site Still Carries Risk
+
+Many building sites close for a few weeks over Christmas and New Year. The risks do not take the same break. An unattended site can still hurt a curious child, tempt a thief or take on water through an open roof, and the business that controls it still has legal duties while it sits empty.
+
+WorkSafe put it plainly in a pre-Christmas reminder headed <a href="https://www.worksafe.govt.nz/about-us/news-and-media/lock-up-your-construction-sites/" target="_blank" rel="noopener" class="text-orange-700 underline">Lock up your construction sites</a>. First published in December 2017 and still on its website, the release quotes WorkSafe's then Chief Inspector Assessments for the Central Region, Marcus Nalter: "Residential or commercial construction sites need to be left safe and secure." He said commercial sites are generally well protected but still need a final check, and that residential sites are particularly attractive to curious children. The release ends with a line worth pinning to the smoko room wall: "It is not just about complying with the law, but also making sure that no one's holiday ends in a trip to the hospital".
+
+The timing matters this year too. In September WorkSafe announced that from October to December 2026 its inspectors would make <a href="https://www.worksafe.govt.nz/about-us/news-and-media/worksafe-inspectors-head-to-farms-and-residential-builds-in-proactive-safety-push/" target="_blank" rel="noopener" class="text-orange-700 underline">proactive assessment visits to residential construction sites</a>, focused on falls from working at height. Scaffolding, open edges and ladders are exactly what the lock-up checklist below asks you to deal with before you leave.
+
+## What the Law Expects While You Are Away
+
+WorkSafe's <a href="https://www.worksafe.govt.nz/managing-health-and-safety/getting-started/introduction-hswa-special-guide/" target="_blank" rel="noopener" class="text-orange-700 underline">introduction to the Health and Safety at Work Act 2015</a> sums up the primary duty of care: "A PCBU must ensure, so far as is reasonably practicable, the health and safety of workers, and that other persons are not put at risk by its work." The guide gives visitors and members of the public who could be affected by a work activity as examples of those other persons. A half-built house with open trenches and a standing scaffold is the result of your work, whether or not anyone is on the tools that day.
+
+A second duty sits on the business that manages or controls a workplace. WorkSafe's page on <a href="https://www.worksafe.govt.nz/managing-health-and-safety/getting-started/understanding-the-law/primary-duty-of-care/duties-for-specific-businesses/" target="_blank" rel="noopener" class="text-orange-700 underline">duties for specific businesses</a> explains that it must ensure, so far as is reasonably practicable, that the workplace, the ways in and out of it, and anything arising from it are without health and safety risks to people. The same page notes that this particular duty is not owed to anyone who is at the workplace for an unlawful purpose. That limit does not remove the primary duty that other people are not put at risk by your work, and WorkSafe's reminder was written with children and the public in mind.
+
+WorkSafe has seen how badly it can go when children get near unsecured materials. In <a href="https://www.worksafe.govt.nz/about-us/news-and-media/children-are-always-at-risk-on-worksites/" target="_blank" rel="noopener" class="text-orange-700 underline">Children are always at risk on worksites</a>, published in June 2020, it reported that a three-year-old visiting his father at a Timaru lumber yard climbed an unsecured stack of barn posts, which collapsed and caused fatal injuries. The company was fined $32,000 and ordered to pay $100,000 in reparation under the older Health and Safety in Employment Act. Chief Inspector Steve Kelly said: "Worksites are not playgrounds."
+
+## WorkSafe's Lock-Up Checklist
+
+The 2017 release sets out the questions to ask before you leave a site for the break:
+
+- Is the site fenced off from the public, and is the boundary secure?
+- Are the public protected from falling material?
+- Is clear signage in place to warn people of danger?
+- Have you stopped unauthorised access, for example by removing ladders or boarding their rungs so they cannot be climbed?
+- Are excavations and openings securely covered or fenced off?
+- Is all plant immobilised so it cannot be used?
+- Are bricks and other materials stacked safely?
+- Are flammable or dangerous substances locked away in secure storage?
+
+On a multi-trade job, agree before the last day who is responsible for each item. The main contractor, the scaffolder and the subbie with gear still on site will each have a part, and a short written list avoids everyone assuming someone else locked up.
+
+## How Site Security Affects Your Insurance Cover
+
+Insurance does not replace a locked gate, but the way you leave a site can decide how a claim is treated. The examples below come from one insurer's published wordings, read in November 2026. Other insurers word their policies differently, so check your own schedule and wording.
+
+Vero's <a href="https://www.vero.co.nz/documents/business/site-cover-policy-wording-march-2024.pdf" target="_blank" rel="noopener" class="text-orange-700 underline">SiteCover contract works policy</a> (effective 1 March 2024, linked from its <a href="https://www.vero.co.nz/business-insurance/contract-works-insurance/contracts-works-policy-wordings.html" target="_blank" rel="noopener" class="text-orange-700 underline">contract works policy documents page</a>) includes these terms:
+
+- You must take all reasonable steps to prevent loss, including reasonable care to protect the contract works and all insured property, and to keep plant, tools and machinery in efficient working order.
+- You must securely fasten tarpaulins over any part of the roof or other exposed openings at the end of each day's work and when work is stopped by bad weather. A summer storm over a closed site is the obvious test of that condition.
+- Hot work such as grinding, cutting or welding carries its own rules, including clearing combustible waste near the work at the end of each day and checking the area one hour after the work is finished. On the last day before the break, that check is easy to skip.
+- Loss to employees' plant, tools and equipment is not covered unless the insurer has agreed and it is endorsed on the schedule.
+- Site security equipment you own, such as alarms, cameras and motion sensors, is covered up to $5,000 for each loss and $10,000 for each period of insurance, paid out of the contract works sum insured, if you have no other insurance for it.
+
+Tools left on site over the break raise a different question. Vero's <a href="https://www.vero.co.nz/documents/business/businessplan-policy-wording-2024.pdf" target="_blank" rel="noopener" class="text-orange-700 underline">BusinessPlan policy wording</a> (July 2024) excludes theft from its material damage section and then puts cover back in specific situations. Its burglary extension covers theft accompanied by violent and forcible entry to or exit from an enclosed building, or a securely locked motor vehicle or storage container, which the wording describes as a fully enclosed shipping container, portable shed or a container built into or secured to a vehicle. Tools in an unlocked container or on an open trailer do not fit that description.
+
+Vero's <a href="https://www.vero.co.nz/documents/business/tradies-insurance-endorsement-07-24.pdf" target="_blank" rel="noopener" class="text-orange-700 underline">Tradies Endorsement</a>, which applies where the schedule shows it, replaces the locked vehicle theft extension with wider theft cover that excludes theft by you or your employees and theft by fraud or false pretence. It sets the excess for those claims at the higher of $2,500 or the theft excess on the schedule. Even on the wider wording, a large excess on a single theft is a good reason to take the expensive gear home.
+
+Liability is the other half. If someone is hurt on a site you left open, the claim would usually be made against your <a href="/types/public-liability/" class="text-orange-700 underline">public liability</a> cover, and a WorkSafe investigation would engage <a href="/types/statutory-liability/" class="text-orange-700 underline">statutory liability</a> cover for defence costs where your policy includes it. Our guides to <a href="/blog/contract-works-insurance-nz-tradies/" class="text-orange-700 underline">contract works insurance</a> and <a href="/blog/tool-insurance-nz-guide/" class="text-orange-700 underline">tool insurance</a> explain each policy in more detail.
+
+## A Last-Day Routine That Works
+
+- Walk the boundary and close every gap in the fence, then check signage is still up and readable.
+- Remove or board ladders, and make sure scaffold access is blocked.
+- Cover or fence excavations, pits and floor openings.
+- Immobilise plant and take keys off site.
+- Stack materials so they cannot topple, and lock away fuels and chemicals.
+- Fasten tarpaulins over open roof areas and openings, and secure loose sheet materials before any wind.
+- Take high-value tools home or lock them in a fully enclosed container, and photograph what stays on site.
+- Leave a contact number on the gate and tell neighbours who to call.
+- Read your contract works and tools wording for security conditions, excesses and what is excluded before you go.
+
+## Key Takeaways
+
+- WorkSafe's lock-up reminder asks for fencing, signage, boarded ladders, covered excavations, immobilised plant and secure storage before a site closes for the break.
+- Under the Health and Safety at Work Act, a business must ensure so far as reasonably practicable that other people are not put at risk by its work, and that duty does not stop when the tools go down.
+- Published wordings such as Vero's attach conditions to contract works cover, including tarpaulins over open roofs, and tie theft cover to locked, fully enclosed vehicles, buildings or containers.
+- Excesses on theft claims can be significant, so the safest place for expensive tools over the break is usually off site.
+
+If your sites, crew or gear have changed this year, it is worth having your contract works, tools and liability cover read against how you will leave things over summer. <a href="/contact/" class="text-orange-700 underline">Get a Quote</a> and have it reviewed before the break.`,
   },
 ]
 
