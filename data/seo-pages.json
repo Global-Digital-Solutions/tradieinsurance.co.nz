@@ -140,7 +140,7 @@
   "priority": "0.8"
  },
  "/trades/scaffolders/": {
-  "lastmod": "2026-09-22",
+  "lastmod": "2026-12-07",
   "changefreq": "monthly",
   "priority": "0.8"
  },
@@ -496,6 +496,11 @@
  },
  "/blog/summer-shutdown-site-security-tradies-2026/": {
   "lastmod": "2026-11-30",
+  "changefreq": "monthly",
+  "priority": "0.6"
+ },
+ "/blog/worksafe-metal-fabrication-visits-2027/": {
+  "lastmod": "2026-12-07",
   "changefreq": "monthly",
   "priority": "0.6"
  }

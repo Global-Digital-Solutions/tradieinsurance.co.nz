@@ -434,73 +434,84 @@ Review your cover at each renewal and check that your limits, your declared turn
   {
     slug: 'income-protection-self-employed-nz',
     title: 'Why Tradies Need Income Protection (ACC Isn\'t Enough)',
-    excerpt: 'ACC covers work injuries but not illness. For self-employed tradies, income protection insurance fills the critical gap that could leave you financially exposed.',
+    excerpt: 'ACC covers injuries but not general illness. Here is what it pays self-employed tradies, how CoverPlus Extra works, and how income protection insurance can fill the gap.',
     category: 'Guide',
     readTime: '6 min read',
-    date: '2026-04-05',
+    date: '2026-12-07',
     author: 'TradieInsurance Editorial',
     image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80',
     content: `## The ACC Misconception
 
-Many tradies believe that ACC (Accident Compensation Corporation) provides comprehensive income protection if they cannot work. It does not. ACC covers injuries that occur as a result of an accident — whether at work, at home, or elsewhere. But it does not cover:
+Many tradies assume ACC will look after their income whenever they cannot work. It is a valuable scheme, but it is built around injury, not illness.
 
-- **Illness:** Cancer, heart disease, back problems caused by wear-and-tear, mental health conditions, and any other non-accident health issue
-- **Elective conditions:** Including some musculoskeletal conditions not directly caused by a specific accident
-- **The full income replacement:** ACC typically covers 80% of your pre-accident earnings up to a maximum (around NZ$115,000 per year as of 2026), and only for lost earnings — not your full business income
+ACC covers <a href="https://www.acc.co.nz/im-injured/what-we-cover/injuries-we-cover" target="_blank" rel="noopener" class="text-orange-700 underline">injuries caused by accidents</a>, whether they happen on the job, at home or on the sports field, and whoever was at fault. It can also cover some conditions that come on gradually because of your work, such as tendonitis from heavy lifting or deafness caused by noise.
 
-For a self-employed tradie, a six-month illness could be financially devastating without income protection in place.
+Its list of <a href="https://www.acc.co.nz/im-injured/what-we-cover/injuries-we-dont-cover" target="_blank" rel="noopener" class="text-orange-700 underline">what it does not cover</a> is where the gap opens up:
+
+- Illness, sickness and contagious diseases
+- Stress and other emotional issues, unless linked to an injury ACC already covers
+- Conditions related to ageing, such as arthritis
+- Injuries that happen over time, unless an activity at work is causing them
+
+ACC also gives unexplained back pain that gets worse over time as an example of something it does not cover in most cases. For someone who lifts for a living, that is worth knowing.
+
+## What ACC Pays When You Are Self-Employed
+
+Self-employed people are automatically placed on <a href="https://www.acc.co.nz/for-business/understanding-your-cover-options/types-of-cover-for-self-employed" target="_blank" rel="noopener" class="text-orange-700 underline">CoverPlus</a>, ACC's standard cover. If an accident stops you working, it pays up to 80% of your taxable income, based on the most recently completed financial year. ACC's own example is someone earning $52,000 a year, who would get up to $800 a week before tax. Payments start a week after the injury.
+
+Two details catch people out. ACC works from <a href="https://www.acc.co.nz/im-injured/financial-support/weekly-compensation/weekly-compensation-for-self-employed" target="_blank" rel="noopener" class="text-orange-700 underline">your earnings after expenses</a>, as filed with Inland Revenue, so a year with heavy deductions means lower compensation. Payments can also be reduced if you go back part-time or your business keeps earning while you recover.
+
+The alternative is <a href="https://www.acc.co.nz/for-business/understanding-your-cover-options/optional-cover-coverplus-extra-cpx" target="_blank" rel="noopener" class="text-orange-700 underline">CoverPlus Extra</a>, an optional ACC product where you agree the amount of cover in advance. ACC pays 100% of the agreed amount before tax, and you can choose a lower-levy option where payments reduce as you return to work. For the 2026/27 year the cover amount can be set between $40,401 and $125,313. It may suit people whose income moves around or who are newly self-employed, but it must be in place before the accident and it is still injury cover. It does not pay if you get sick.
 
 ## What Income Protection Insurance Does
 
-Income protection insurance (also called income continuance or disability income insurance) pays you a regular benefit if you cannot work due to illness or injury. Key features include:
+Income protection insurance pays a regular benefit if illness or injury leaves you unable to work. Policies differ, but these are the main parts to understand:
 
-**Benefit amount:** Typically up to 75% of your pre-disability income. For self-employed tradies, income is assessed based on your average earnings over the previous 1–3 years.
+- Benefit amount: the monthly sum insured, usually capped at a share of your income before you were disabled.
+- Waiting period: how long you must be unable to work before payments begin.
+- Benefit period: how long payments can continue for one claim.
+- Definition of disability: whether you are tested against your own trade or against any work you could do.
 
-**Waiting period (excess period):** The time between when you become unable to work and when benefits start paying. Common options are 4 weeks, 8 weeks, or 13 weeks. A longer waiting period reduces the premium.
+As one example, <a href="https://www.fidelitylife.co.nz/media/tujpz3dd/factsheet-income-protection-cover.pdf" target="_blank" rel="noopener" class="text-orange-700 underline">Fidelity Life's income protection factsheet</a> (November 2025, read in December 2026) describes cover of up to 75% of usual gross income, subject to a maximum amount. It offers waiting periods from 2 weeks to 2 years, and payments lasting 2 years, 5 years, or to age 65 or 70 depending on occupation. Other insurers set their own limits.
 
-**Benefit period:** How long benefits are paid. Options range from 2 years to age 65. A longer benefit period is more expensive but provides better protection for serious long-term conditions.
-
-**Own occupation vs any occupation:** Own occupation cover pays if you cannot perform your specific trade. Any occupation pays only if you cannot do any kind of work at all. For tradies, own occupation is strongly recommended — a roofer with a broken leg cannot roof, even if they can technically do desk work.
-
-## Why Self-Employed Tradies Are Most at Risk
-
-Employees typically have access to sick leave entitlements (10 days per year under the Holidays Act) and sometimes employer-funded income protection schemes. Self-employed tradies have neither.
-
-If you cannot work:
-- Your income stops immediately
-- Business overhead (insurance, vehicle costs, loan repayments) continues
-- Your mortgage, rent, and living expenses continue
-- You cannot access employer sick pay
-
-Without income protection, the only options are depleting savings, borrowing from family, or selling assets.
+The definition of disability deserves the closest read. A roofer with a badly broken leg may be able to answer phones but cannot roof. Ask which definition applies to your occupation, because it can change with the occupation class on your schedule.
 
 ## How ACC and Income Protection Work Together
 
-The good news is that you do not pay income protection premiums for income covered by ACC. Most income protection policies are structured to coordinate with ACC:
+It is easy to assume the two payments stack. Often they do not.
 
-- If you have an accident covered by ACC, ACC pays first (80% of pre-accident income up to the cap)
-- Income protection tops up the difference between ACC payments and your policy benefit
-- If ACC does not apply (illness, non-work injury in some cases), income protection pays the full benefit from the end of the waiting period
+Fidelity Life's <a href="https://www.fidelitylife.co.nz/media/2lcblfeh/life-protect-income-cover-policy-wording.pdf" target="_blank" rel="noopener" class="text-orange-700 underline">LifeProtect Income Cover wording</a>, effective 22 September 2026, shows how an offset can work. It pays the lesser of the monthly benefit or 75% of pre-disability income, after taking off other income, and it counts ACC payments as other income. The policy payment and other income together cannot exceed 75% of pre-disability income.
 
-This coordination means your premium is lower than if you needed full cover for all scenarios.
+Here is what that means in a simplified example. Say you earned $6,000 a month before an accident, measured the same way by ACC and the insurer. Seventy-five percent is $4,500. If ACC is paying you 80%, or $4,800, a policy with that formula would have nothing to add while the full ACC payment continues. If you were off work with an illness instead, ACC would pay nothing and the policy could pay up to the $4,500, once the waiting period ended and if your monthly benefit was that high.
 
-## What Does Income Protection Cost for a NZ Tradie?
+Not every policy is written this way, so ask how ACC payments affect a claim before you settle on a benefit amount.
 
-Premiums depend on your age, income, waiting period, benefit period, and trade type. Rough indicative ranges for a self-employed tradie:
+## Why Self-Employed Tradies Are Most Exposed
 
-| Age | Income | Waiting Period | Approximate Monthly Premium |
-|-----|--------|---------------|---------------------------|
-| 30 | $70,000 | 8 weeks | $35–$60/month |
-| 40 | $90,000 | 8 weeks | $60–$100/month |
-| 50 | $100,000 | 4 weeks | $120–$200/month |
+Eligible employees are entitled to <a href="https://www.employment.govt.nz/leave-and-holidays/sick-leave/taking-sick-leave" target="_blank" rel="noopener" class="text-orange-700 underline">10 days of paid sick leave a year</a>. That entitlement comes from an employer, so if you work for yourself there is nobody to pay it. When the work stops, the income usually does too, while vehicle payments, insurance, rent and the mortgage carry on.
 
-These are indicative only. Your actual premium will depend on your health history, trade type, and the specific policy terms.
+Before you look at policies, work out three numbers: what the household needs each month, what the business must keep paying while you are off, and how many weeks your savings would cover. The last one tells you how long a waiting period you could manage.
 
-## Taking Action
+## Insurance Questions to Ask Before You Apply
 
-Income protection is one of those policies that you hope you never need — but if you do need it, you will be extremely grateful you have it. The best time to get it in place is while you are healthy; premiums increase with age and health issues can make cover more expensive or difficult to obtain.
+- Does the policy cover illness as well as injury, and which conditions are excluded?
+- How is self-employed income measured, and over what period? The LifeProtect wording uses average monthly earned income for any 12 consecutive months in the three years before the disability started.
+- What proof of income will be needed at claim time?
+- How do ACC payments, including CoverPlus Extra, affect the benefit?
+- Does the definition of disability refer to your own occupation?
+- What happens if you can return to light duties or part-time work?
 
-Use our service to connect with a specialist broker who can assess your income protection needs and find the right policy for your situation.`,
+The price will depend on your own details, such as your age, occupation, health, waiting period and benefit period. Answer every question on the application fully, because the insurer relies on what you tell it.
+
+Our <a href="/types/income-protection/" class="text-orange-700 underline">income protection page</a> explains the cover in more detail, and our guide to <a href="/blog/tradie-business-structure-insurance-nz/" class="text-orange-700 underline">sole trader and company structures</a> looks at what changes when you move from one to the other.
+
+## Key Takeaways
+
+- ACC covers injuries, including some caused gradually by work. It does not cover general illness.
+- Standard ACC cover pays up to 80% of taxable income, starting a week after the injury. CoverPlus Extra lets you agree the amount in advance.
+- Income protection can cover illness as well as injury, but some policies reduce the benefit by what ACC pays.
+
+If an illness would leave you without an income, <a href="/contact/" class="text-orange-700 underline">Get a Quote</a> and have your options explained against how you earn.`,
   },
   {
     slug: 'worksafe-nz-tradies-compliance',
@@ -2886,6 +2897,97 @@ Liability is the other half. If someone is hurt on a site you left open, the cla
 - Excesses on theft claims can be significant, so the safest place for expensive tools over the break is usually off site.
 
 If your sites, crew or gear have changed this year, it is worth having your contract works, tools and liability cover read against how you will leave things over summer. <a href="/contact/" class="text-orange-700 underline">Get a Quote</a> and have it reviewed before the break.`,
+  },
+  {
+    slug: 'worksafe-metal-fabrication-visits-2027',
+    title: 'WorkSafe Is Visiting Metal Workshops: Are You Ready?',
+    excerpt: 'From January to March 2027 WorkSafe inspectors will visit hundreds of metal manufacturing workplaces. Here is what they will look at, how to prepare over the break, and how an improvement notice can affect your insurance.',
+    category: 'Safety',
+    readTime: '7 min read',
+    date: '2026-12-07',
+    author: 'TradieInsurance Editorial',
+    image: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=80',
+    content: `## Inspectors Are Heading for Metal Workshops
+
+If you weld, press, cut or fold metal in a workshop, a WorkSafe inspector could be in touch early in the new year.
+
+On 1 December 2026 WorkSafe announced <a href="https://www.worksafe.govt.nz/about-us/news-and-media/hundreds-of-metal-manufacturing-workplaces-to-get-proactive-safety-visits-from-worksafe-this-summer/" target="_blank" rel="noopener" class="text-orange-700 underline">a three-month programme of proactive visits to metal manufacturers</a>. From January to March 2027, inspectors will visit hundreds of workplaces across the country, including aluminium, steel, sheet and fabricated metal product manufacturers and smelters.
+
+WorkSafe says inspectors will look in particular at machinery safety, the management of hazardous substances and worker exposure to welding fumes, as well as how workers are involved in health and safety. Businesses will be contacted in advance to arrange a time, and a visit typically takes about an hour.
+
+Area Manager Savio Valladares was direct about why: "Too many businesses still aren't getting the basics right, like guarding on machinery, controlling fumes, managing hazardous substances, and training workers." He said ineffective machine guarding and lockout practices were common issues in past assessments.
+
+Plenty of fabrication businesses are also trades businesses, making balustrades, brackets and frames in the shed and fitting them on site. If that is you, the summer break is a good time to walk the workshop with fresh eyes.
+
+## What Happens During a Visit
+
+WorkSafe's page on <a href="https://www.worksafe.govt.nz/managing-health-and-safety/businesses/workplace-assessments/" target="_blank" rel="noopener" class="text-orange-700 underline">what to expect from an assessment</a> describes four parts. The inspector talks with the owner or manager and with a worker, walks around the workplace, looks more closely at anything that raises concerns, and may ask for documents such as licences or a risk register.
+
+Two points on that page are worth passing on to the crew. An assessment does not necessarily mean someone has complained or that something is wrong. The inspector will also check that what they are told matches what actually happens day to day, so a tidy folder will not make up for a guard sitting on the floor beside the press.
+
+The December announcement says the focus is on engagement, but inspectors may take enforcement action, such as issuing an improvement notice, if they identify health and safety risks.
+
+## Machine Guarding and Lockout
+
+Past court cases show what is at stake. In <a href="https://www.worksafe.govt.nz/about-us/news-and-media/unsafe-machinery-costs-digits-and-dollars/" target="_blank" rel="noopener" class="text-orange-700 underline">Unsafe machinery costs digits and dollars</a>, published in May 2024, WorkSafe described a worker at a Timaru engineering firm who had two fingers amputated in a punch and shear machine. The business was fined $247,500 and ordered to pay $35,000 in reparation. At an Auckland engineering firm, a worker had three fingers partially amputated using a punch and forming press. That business was fined $200,000 and ordered to pay $35,337.
+
+WorkSafe's <a href="https://www.worksafe.govt.nz/topic-and-industry/machinery/safe-use-of-machinery/" target="_blank" rel="noopener" class="text-orange-700 underline">safe use of machinery guidance</a> includes checklist questions you can take straight to each machine:
+
+- Do the guards stop workers touching dangerous moving parts?
+- Are they firmly secured and not easily removed?
+- Have any been tampered with or taken off?
+- Are foot controls guarded against being turned on accidentally?
+- Do workers know what to do if a guard is damaged, missing or inadequate?
+
+Servicing needs its own procedure. WorkSafe's <a href="https://www.worksafe.govt.nz/topic-and-industry/machinery/keeping-workers-safe-with-machine-lockouts/" target="_blank" rel="noopener" class="text-orange-700 underline">machine lockout guidance</a> says machinery that could cause harm must be locked out before it is serviced, if that is reasonably practicable. That means shutting off every energy source, releasing stored energy such as hydraulic pressure or compressed springs, and fitting a physical lock. The business must have a lockout procedure, and workers must be trained in it or supervised when they use it.
+
+One-off jobs deserve the same care. In March 2026 WorkSafe reported on <a href="https://www.worksafe.govt.nz/about-us/news-and-media/fatal-crush-exposes-risks-of-unplanned-work/" target="_blank" rel="noopener" class="text-orange-700 underline">a fatal crush at an engineering business in Ōtorohanga</a>, where a 1.84-tonne press brake fell while it was being moved into a workshop. WorkSafe found the job was poorly planned, with no task-specific risk assessment. The court ordered about $140,000 in reparation and imposed a $9,000 fine. If you are rearranging the workshop over the break, plan the lift before anyone touches the machine.
+
+## Welding Fume and Hazardous Substances
+
+WorkSafe's fact sheet on <a href="https://www.worksafe.govt.nz/topic-and-industry/welding/welding-and-local-exhaust-ventilation/" target="_blank" rel="noopener" class="text-orange-700 underline">welding and local exhaust ventilation</a> links welding fume to short-term effects such as metal fume fever, and to long-term harm including permanent lung damage and cancers of the lung, larynx and urinary tract.
+
+It expects businesses to prefer controls that protect everyone in the area. Local exhaust ventilation does that, while a respirator protects only the person wearing it, so a mask should not usually be the first or only control. The hood should sit as close as possible to the source, ideally less than one hood diameter away, and the welder must not be positioned between the fume and the hood. WorkSafe also recommends exposure monitoring where workers are exposed to welding fume.
+
+Then there is the paperwork for what is on the shelf. Businesses must keep <a href="https://www.worksafe.govt.nz/topic-and-industry/hazardous-substances/managing/inventory/" target="_blank" rel="noopener" class="text-orange-700 underline">an inventory of their hazardous substances</a>, and WorkSafe says any quantity counts, with limited exceptions such as consumer products used in household quantities and ways. For each substance the inventory must show its name and UN number if available, the maximum amount likely to be on site, where it is kept, any storage and segregation requirements, and a current safety data sheet or a summary of its key information. Include any hazardous waste.
+
+## How Your Insurance Cover Responds
+
+A workshop injury can touch several types of cover, and each has limits. The examples below come from one insurer's published document, Vero's <a href="https://vero.co.nz/documents/business/vero-combined-broadform-liability-07-24.pdf" target="_blank" rel="noopener" class="text-orange-700 underline">Combined Broadform, Employers and Statutory Liability policy wording</a> (07/24), read in December 2026. Other insurers word their policies differently, so check your own schedule and wording.
+
+- Public liability is not designed for injuries to your own crew. The broadform section excludes injury to employees, with limited exceptions in its definition of an employee, and injury that falls within the accident compensation scheme.
+- Employers liability covers defence costs and damages for claims by employees injured in the course of their work, but not compensation for injuries where the person is entitled to ACC.
+- Statutory liability covers defence costs for a claim under the Acts it applies to. Its definition of a fine includes reparation ordered after a Health and Safety at Work Act prosecution, to the extent that it is lawful to insure.
+- Hot work away from your premises is covered only if set precautions are followed every time. They include clearing combustible material for at least six metres when welding or cutting, or covering it where that is impracticable, and checking for signs of fire half an hour after each period of work.
+
+Fines are a separate matter. WorkSafe's <a href="https://www.worksafe.govt.nz/managing-health-and-safety/getting-started/introduction-hswa-special-guide/" target="_blank" rel="noopener" class="text-orange-700 underline">guide to the Act</a> says insurance cannot be used to pay fines or infringement fees imposed under the Health and Safety at Work Act, although it can be used for reparation ordered by a court.
+
+## Why an Improvement Notice Matters to Your Policy
+
+An improvement notice sets a period for fixing a problem. WorkSafe's guide says the person who receives it must comply within that period or be liable on conviction to a fine, and that an inspector may extend the period before it expires.
+
+It can affect insurance too. In the same Vero wording, the employers liability section excludes any claim arising from a failure to comply with an improvement, prohibition or suspension notice issued under the Health and Safety at Work Act. The statutory liability section excludes an intentional, knowing or wilful failure to comply with one.
+
+So if you receive a notice, diary the date, keep photos and invoices showing the fix, and ask for more time before the deadline if parts are delayed. Ask your broker or insurer whether you need to tell them about it.
+
+Our <a href="/trades/welders/" class="text-orange-700 underline">welders insurance page</a> and guides to <a href="/types/statutory-liability/" class="text-orange-700 underline">statutory liability</a> and <a href="/blog/public-liability-tradies-explained/" class="text-orange-700 underline">public liability</a> cover each policy in more detail.
+
+## A Workshop Checklist for the Break
+
+- Check every guard is fitted, effective and maintained, and take any machine that fails out of use.
+- Write down the lockout steps for each machine and make sure there are enough locks and tags.
+- Test the fume extraction and move hoods closer to the work where you can.
+- Update the hazardous substances inventory and replace out-of-date safety data sheets.
+- Ask the crew which machine or task worries them most, and record what you change.
+- Read your liability wording for hot work conditions and exclusions about notices.
+
+## Key Takeaways
+
+- WorkSafe inspectors will visit hundreds of metal manufacturing workplaces from January to March 2027.
+- The focus is on machinery safety, hazardous substances, welding fume and worker involvement.
+- Fines under the Health and Safety at Work Act cannot be insured, and ignoring an improvement notice can put cover at risk under some wordings.
+
+If your workshop has added machines, people or site work this year, it is worth having your cover read against what you do now. <a href="/contact/" class="text-orange-700 underline">Get a Quote</a> and have it reviewed before the visits begin.`,
   },
 ]
 

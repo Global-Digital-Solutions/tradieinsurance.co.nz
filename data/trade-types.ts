@@ -1781,7 +1781,7 @@ export const tradeTypes: TradeType[] = [
     stats: [
       { value: '5 m', label: 'Certificate of competence', note: 'Erecting, altering, repairing or dismantling a scaffold with any part 5 m or more above ground needs the appropriate certificate of competence.', source: 0 },
       { value: '24 hours', label: 'Notice to WorkSafe', note: 'Erecting or dismantling scaffolding with a risk of falling 5 m or more needs 24 hours\' notice to WorkSafe.', source: 1 },
-      { value: '4 years', label: 'Certificate validity', note: 'Certificates of competence are issued by SARNZ under delegated authority from WorkSafe and are valid for four years.', source: 0 },
+      { value: '4 years', label: 'Certificate validity', note: 'Since 1 December 2026 WorkSafe has handled certificate of competence applications and renewals directly. Certificates are valid for four years, and cards issued earlier by SARNZ stay valid until they expire.', source: 7 },
     ],
     introText: [
       'A scaffold is a temporary structure that other trades, clients and the public walk under, work on and rely on. Scaffolding insurance is usually public liability for injury to others and damage to their property, with statutory liability, cover for scaffold equipment and vehicles, and attention to what happens when a scaffold is left on site for others to use.',
@@ -1795,8 +1795,8 @@ export const tradeTypes: TradeType[] = [
     ],
     legalCallout: {
       title: 'Certificates of competence and notifiable scaffolds',
-      body: 'Anyone who erects, alters, repairs or dismantles a scaffold of which any part is five metres or more above the ground must hold the appropriate class of certificate of competence for that type of scaffold. The Health and Safety in Employment Regulations split scaffolding into basic, advanced and suspended. Certificates are issued by SARNZ under delegated authority from WorkSafe and are valid for four years. Erecting or dismantling scaffolding with a risk of falling five metres or more must also be notified to WorkSafe at least 24 hours before work starts.',
-      source: 0,
+      body: 'Anyone who erects, alters, repairs or dismantles a scaffold of which any part is five metres or more above the ground must hold the appropriate class of certificate of competence for that type of scaffold. The Health and Safety in Employment Regulations split scaffolding into basic, advanced and suspended. WorkSafe took over certificate applications and renewals from SARNZ on 1 December 2026. Certificates are valid for four years, existing SARNZ-issued cards remain valid until they expire, and a renewal must be applied for before the expiry date because there is no grace period. Erecting or dismantling scaffolding with a risk of falling five metres or more must also be notified to WorkSafe at least 24 hours before work starts.',
+      source: 8,
     },
     coverPackage:
       'For a scaffolding business: public liability at a limit that meets your contracts, with attention to how the wording treats damage to the building being scaffolded and damage from vibration or loss of support, statutory liability for defence costs, and cover for scaffold equipment in the yard, in transit and on hire, plus vehicles. Businesses erecting public access or suspended scaffolds usually have more to check against their contracts.',
@@ -1810,7 +1810,7 @@ export const tradeTypes: TradeType[] = [
       'Claims history',
     ],
     legalRequirements: [
-      'Health and Safety in Employment Regulations 1995: anyone erecting, altering, repairing or dismantling a scaffold with any part 5 m or more above ground must hold the appropriate certificate of competence (basic, advanced or suspended).',
+      'Health and Safety in Employment Regulations 1995: anyone erecting, altering, repairing or dismantling a scaffold with any part 5 m or more above ground must hold a current certificate of competence covering that type of scaffold. The four types are elementary, intermediate, advanced and proprietary system suspended.',
       'Erecting or dismantling scaffolding with a risk of falling 5 m or more is particular hazardous work that must be notified to WorkSafe at least 24 hours in advance.',
       'Health and Safety at Work Act 2015: businesses on a shared site have overlapping duties and must consult, co-operate and co-ordinate with each other. They cannot contract out of their duties.',
       'NZECP 34 and WorkSafe guidance: scaffolding must be kept at least 4 m from a low voltage overhead line into a property unless the property owner has given written consent, or the power has been isolated.',
@@ -1885,6 +1885,8 @@ export const tradeTypes: TradeType[] = [
       { label: 'WorkSafe: Introduction to the Health and Safety at Work Act 2015', url: 'https://www.worksafe.govt.nz/managing-health-and-safety/getting-started/introduction-hswa-special-guide/' },
       { label: 'Vero: Combined Broadform, Employers and Statutory Liability policy wording (07/24)', url: 'https://www.vero.co.nz/documents/business/vero-combined-broadform-liability-07-24.pdf' },
       { label: 'ACC: Getting to know ACC, overview for employers and the self-employed', url: 'https://www.acc.co.nz/assets/business/acc4871-business-overview.pdf' },
+      { label: 'WorkSafe: WorkSafe takes over scaffolder certificate of competence services', url: 'https://www.worksafe.govt.nz/about-us/news-and-media/worksafe-takes-over-scaffolder-certificate-of-competence-services/' },
+      { label: 'WorkSafe: Apply for a scaffolder certificate of competence', url: 'https://www.worksafe.govt.nz/topic-and-industry/working-at-height/apply-scaffolder-coc/' },
     ],
     recommendedCover: ['public-liability', 'statutory-liability', 'tools-equipment', 'commercial-vehicle'],
   },
