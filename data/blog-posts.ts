@@ -14,65 +14,59 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'tradie-insurance-guide-nz',
     title: 'The Complete Guide to Tradie Insurance (2026)',
-    excerpt: 'Everything tradies need to know about insurance — from public liability to income protection — in plain English.',
+    excerpt: 'Everything tradies need to know about insurance, from public liability to income protection, in plain English.',
     category: 'Guide',
     readTime: '8 min read',
-    date: '2026-05-01',
+    date: '2026-12-14',
     author: 'TradieInsurance Editorial',
     image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80',
-    content: `## Why Insurance Matters for NZ Tradies
+    content: `## Why Insurance Matters for Tradies
 
-New Zealand's construction and trades sector employs over 250,000 people and contributes billions to the economy annually. Yet many tradies — especially sole traders and small operators — work without adequate insurance cover, leaving themselves exposed to potentially business-ending claims.
+Many tradies, especially sole traders and small operators, run their business with less cover than they think they have. A single uninsured claim can cost more than years of premiums, and it usually arrives at the worst possible time.
 
-Insurance for tradies is not just about compliance. It is about protecting the income, assets, and reputation you have worked hard to build. A single claim without cover can cost more than years of premiums.
+Insurance for tradies is not just about ticking a box for a main contractor. It protects the income, assets and reputation you have built. This guide explains the main types of cover in plain English, and links to our more detailed guides on each one.
 
-## The Core Cover Every NZ Tradie Needs
+## The Core Cover Most Tradies Consider
 
 ### Public Liability Insurance
 
-Public liability (PL) is the foundation of any tradie insurance package. It covers you if a client, member of the public, or their property is injured or damaged because of your work. Without it, you would be personally liable for legal costs and any compensation awarded.
+Public liability covers you if a client, a member of the public or their property is injured or damaged because of your work. Without it, you could be personally responsible for legal costs and any compensation awarded.
 
-Most NZ building contracts, principal contractors, and commercial clients require proof of PL cover before you start work. Limits of NZ$1M–$5M are typical for residential work; commercial and infrastructure projects often require NZ$10M–$20M.
+Many principal contractors and commercial clients ask for proof of public liability cover before you start work, and some set a minimum limit in the contract. Check the limit your contracts ask for rather than relying on a rule of thumb. Our guide to <a href="/blog/public-liability-tradies-explained/" class="text-orange-700 underline">public liability for tradies</a> covers limits, exclusions and common claim scenarios.
 
 ### Tools and Equipment Cover
 
-Your tools are your livelihood. A stolen toolbox or broken power tools can stop your business in its tracks. Tools and equipment insurance covers theft, accidental damage, and mysterious disappearance — whether the tools are in your vehicle, on a job site, or in your workshop.
-
-Cover typically operates on a new-for-old basis, meaning you get the current replacement cost rather than the depreciated value. Check that your sum insured reflects the actual replacement cost of your tools.
+Your tools are your livelihood. A stolen toolbox or broken power tools can stop work in its tracks. Tools and equipment cover can respond to theft and accidental damage, whether the tools are in your vehicle, on site or in your workshop, depending on the policy. Conditions about locked vehicles and overnight storage vary between insurers, so read them closely. Make sure your sum insured reflects what it would actually cost to replace what you own today. See our <a href="/blog/tool-insurance-nz-guide/" class="text-orange-700 underline">tool insurance guide</a> for more.
 
 ### Commercial Vehicle Insurance
 
-Your ute or van is a business asset, not just a personal vehicle. Standard personal vehicle policies typically exclude business use — meaning if you have an accident driving to or from a job, you may not be covered. Commercial vehicle insurance addresses this gap and can also cover tools kept in the vehicle.
+Your ute or van is a business asset. A private motor policy may not cover business use, so tell your insurer how the vehicle is really used. Our guide to <a href="/blog/tradie-vehicle-insurance-nz/" class="text-orange-700 underline">commercial vehicle insurance</a> explains what to check.
 
 ### Income Protection Insurance
 
-ACC covers workplace injuries but not illness or non-work injuries. For a self-employed tradie, an illness or off-job injury can be just as financially devastating as a workplace accident. Income protection insurance replaces up to 75% of your pre-tax income if you cannot work, giving you time to recover without financial pressure.
+ACC is a no-fault scheme. Its page on <a href="https://www.acc.co.nz/im-injured/what-we-cover/injuries-we-cover" target="_blank" rel="noopener" class="text-orange-700 underline">injuries it covers</a> says it covers everyone who is injured in an accident in Aotearoa, whatever they were doing and whoever was at fault. What it does not cover is illness. ACC's list of <a href="https://www.acc.co.nz/im-injured/what-we-cover/injuries-we-dont-cover" target="_blank" rel="noopener" class="text-orange-700 underline">injuries it does not cover</a> starts with illness, sickness and contagious diseases, and also includes conditions related to ageing such as arthritis.
+
+For a self-employed tradie, a serious illness can be as financially damaging as an accident. Income protection insurance pays a regular benefit if illness or injury stops you working, with the amount, waiting period and benefit period set by the policy. Our guide to <a href="/blog/income-protection-self-employed-nz/" class="text-orange-700 underline">income protection for the self-employed</a> explains how it works alongside ACC.
 
 ### Statutory Liability Insurance
 
-The Health and Safety at Work Act 2015 imposes significant obligations on NZ businesses. If you or one of your workers breaches health and safety legislation — even unintentionally — WorkSafe NZ can prosecute. Statutory liability insurance covers legal defence costs and fines where they are insurable.
+The Health and Safety at Work Act 2015 places duties on every business, including a sole trader or self-employed person, who WorkSafe's <a href="https://www.worksafe.govt.nz/managing-health-and-safety/getting-started/introduction-hswa-special-guide/" target="_blank" rel="noopener" class="text-orange-700 underline">introduction to the Act</a> confirms is a PCBU. If WorkSafe prosecutes, statutory liability cover can help with legal defence costs, depending on the policy.
+
+It cannot pay everything. WorkSafe's guide states that insurance policies cannot be used to pay fines or infringement fees imposed under the Act, although insurance can be used for reparation ordered by a court. Our <a href="/types/statutory-liability/" class="text-orange-700 underline">statutory liability guide</a> has more detail.
 
 ## How Much Does Tradie Insurance Cost?
 
-Costs vary based on trade type, turnover, number of staff, and the level of cover you choose. As a rough guide:
-
-- **Public liability only (sole trader):** NZ$30–$80/month
-- **Public liability + tools:** NZ$60–$130/month
-- **Full package (PL + tools + vehicle + income protection):** NZ$150–$350/month
-
-These are indicative ranges only. A broker can provide a precise quote based on your specific situation.
+There is no single price. Each insurer sets premiums on your own details, such as your trade, turnover, number of staff, the limits and sums insured you choose, and your claims history. Two tradies in the same trade can pay very different amounts. The only reliable figure is a quote based on your actual business, which is why this site does not publish price ranges.
 
 ## Getting the Right Cover for Your Trade
 
-Different trades carry different risks. Electricians and roofers face higher liability than painters and handymen. Builders doing structural work need higher limits than those doing fit-out. Always disclose your full scope of work to your insurer or broker — gaps in disclosure can invalidate your cover when you need it most.
+Different trades carry different risks. Work at height, hot work, gas and electrical work, and structural building all bring their own exposures. Our <a href="/trades/" class="text-orange-700 underline">trade pages</a> explain the main risks and licensing rules for each trade.
 
-## The Broker Advantage
-
-Buying tradie insurance through a specialist broker gives you access to policies that may not be available directly, and ensures your cover is tailored to your trade. A good broker will review your contracts, understand your workflow, and recommend the right mix of cover. Best of all, broker advice typically costs you nothing — they are paid by commission from the insurer.
+Always describe your full scope of work accurately when you apply for cover and when you renew. If what you do changes, such as taking on staff, subcontracting, or moving from residential into commercial work, tell your insurer or adviser. Cover is written around what you said you do, and a gap between that and what you actually do is where claims go wrong.
 
 ## Next Steps
 
-Use our service to connect with a specialist tradie insurance broker. Tell us your trade, your business size, and what cover you need — and we will match you with a licensed broker who can find you the best deal.`,
+Tell us your trade, the size of your business and the cover you are interested in, and we will pass your enquiry on so the right options can be discussed with you. <a href="/contact/" class="text-orange-700 underline">Get a Quote</a> to get started.`,
   },
   {
     slug: 'builder-insurance-checklist-nz',
@@ -2988,6 +2982,96 @@ Our <a href="/trades/welders/" class="text-orange-700 underline">welders insuran
 - Fines under the Health and Safety at Work Act cannot be insured, and ignoring an improvement notice can put cover at risk under some wordings.
 
 If your workshop has added machines, people or site work this year, it is worth having your cover read against what you do now. <a href="/contact/" class="text-orange-700 underline">Get a Quote</a> and have it reviewed before the visits begin.`,
+  },
+  {
+    slug: 'worksafe-research-crew-speaking-up-2026',
+    title: 'Is Your Crew Speaking Up? What WorkSafe\'s New Research Shows',
+    excerpt: 'WorkSafe research published in December 2026 found far fewer workers than employers think safety is discussed openly. Here is what the law expects, what workers can do, and where insurance fits.',
+    category: 'Safety',
+    readTime: '7 min read',
+    date: '2026-12-14',
+    author: 'TradieInsurance Editorial',
+    image: 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=80',
+    content: `## What the New Research Found
+
+Ask the boss whether safety gets talked about openly on site and you will probably hear yes. Ask the crew and the answer is often different.
+
+On 9 December 2026 WorkSafe published <a href="https://www.worksafe.govt.nz/about-us/news-and-media/safer-work-is-increasingly-seen-as-good-business/" target="_blank" rel="noopener" class="text-orange-700 underline">results from two studies</a> into how businesses manage health and safety. The Workforce Insights Programme, carried out by Verian, surveyed 2,099 employers and 1,769 workers. The Impact and Effectiveness Monitor, carried out by Research New Zealand, asked 1,063 businesses what changed after a WorkSafe visit.
+
+Much of it is encouraging. Six in 10 businesses identified health and safety improvements because of their contact with WorkSafe, and where an improvement was identified, 95% had made it or were working on it within weeks. Among employers, 76% had made a health and safety improvement in the past year, and 36% strongly agreed that what is good for health and safety is good for business, up 6 points on 2025.
+
+Two numbers stand out for anyone running a crew. While 61% of employers say risks are always discussed openly and helpfully, only 31% of workers say the same. And in construction, fewer workers say changes followed an issue they raised: 67%, down 13 points.
+
+WorkSafe's release sums it up in one line: "a good system is one workers can feel." Its advice is to make health and safety a team effort, talk regularly with workers, act on their ideas and tell them what was done.
+
+## Why a Quiet Crew Is a Risk
+
+The people on the tools see the hazards first. They know which ladder has a bent foot, which trench wall looked soft after the rain and which apprentice is not confident on the nail gun. If they stop mentioning these things because nothing seems to happen, the owner loses the earliest warning there is.
+
+That matters over summer. Crews change as people take leave, labour hire fills gaps, and jobs are rushed to finish before the break or restarted quickly in January. Those are exactly the moments when a quiet word from a worker can prevent an injury, and when a worker who feels nobody listens is least likely to say it.
+
+## What the Law Expects of Small Trade Businesses
+
+Talking with your workers about safety is not optional, even for a two-person business.
+
+Section 58 of the <a href="https://www.legislation.govt.nz/act/public/2015/0070/latest/DLM5976956.html" target="_blank" rel="noopener" class="text-orange-700 underline">Health and Safety at Work Act 2015</a> says a PCBU must, so far as is reasonably practicable, engage with workers who are, or are likely to be, directly affected by a matter relating to work health or safety. A breach is an offence carrying a fine of up to $20,000 for an individual and up to $100,000 for any other person.
+
+WorkSafe's <a href="https://www.worksafe.govt.nz/managing-health-and-safety/businesses/worker-engagement-and-participation/worker-engagement-participation-and-representation-gpg/" target="_blank" rel="noopener" class="text-orange-700 underline">good practice guidelines on worker engagement</a> state that businesses must have worker engagement and participation practices regardless of their size, level of risk or the type of work they carry out. The size and structure of the business is one of the things that shapes what is reasonably practicable, so a small crew does not need a committee and a policy manual. It does need a real way for people to raise issues and be heard.
+
+The guidelines list the points where a business must engage, including when it is:
+
+- identifying hazards and assessing risks
+- proposing changes that may affect workers' health or safety
+- deciding how to eliminate or minimise risks, and whether welfare facilities are adequate
+- setting procedures for resolving issues, monitoring and training
+
+If your workers are represented by a health and safety representative, engagement must involve that representative.
+
+## Workers' Rights That Owners Should Know
+
+WorkSafe's <a href="https://www.worksafe.govt.nz/managing-health-and-safety/getting-started/introduction-hswa-special-guide/" target="_blank" rel="noopener" class="text-orange-700 underline">introduction to the Act</a> sets out two protections that a site owner should understand before a disagreement happens.
+
+The first is the right to stop work. A worker can refuse to work, or stop work, if they believe doing it would expose them to a serious risk arising from immediate or imminent exposure to a hazard. They need to tell the business as soon as possible that they have stopped, and try to resolve the matter. The guide also notes that workers cannot refuse work where the work normally carries understood risks that have not materially increased.
+
+The second is protection from adverse conduct. The guide explains that it is an offence to treat a worker badly, for example by dismissing them or ending a contractor's contract, because they raised a health and safety concern, helped resolve an issue, stopped unsafe work or took on a role such as health and safety representative. A person affected can apply to the District Court, and employees may also have a personal grievance.
+
+For a busy owner, the practical lesson is simple. When someone says a job is unsafe, the safest and cheapest response is to stop, look and talk, not to argue about the programme.
+
+## How Insurance Fits When Something Goes Wrong
+
+A serious incident on a small job can lead to a WorkSafe investigation, a prosecution and a claim, sometimes all at once. Insurance helps with some of that, but not all of it.
+
+Start with what cannot be insured. WorkSafe's guide states that insurance policies cannot be used to pay fines or infringement fees imposed under the Act, and that it is an offence under section 29 to offer or enter into a policy that would. The fine for a breach comes out of the business, whatever cover you hold. WorkSafe's <a href="https://www.worksafe.govt.nz/managing-health-and-safety/getting-started/understanding-the-law/offences-and-penalties-under-the-health-and-safety-at-work-act-2015/" target="_blank" rel="noopener" class="text-orange-700 underline">penalties table</a> puts the maximum for failing to comply with a duty at $100,000 for an individual business owner, such as a self-employed tradie, and $500,000 for a company. Where the failure exposes someone to a risk of death or serious injury or illness, the maximums are $300,000 and $1.5 million.
+
+Reparation is different. The same guide says insurance can be used to make reparation payments ordered by a court as part of a sentence. Whether a particular policy pays reparation, and on what conditions, depends on its wording.
+
+That is where <a href="/types/statutory-liability/" class="text-orange-700 underline">statutory liability cover</a> comes in. Depending on the policy, it can respond to legal defence costs in a prosecution and to reparation where that is lawful to insure. <a href="/types/public-liability/" class="text-orange-700 underline">Public liability</a> is a separate policy aimed at injury to other people and damage to their property, and it is generally not designed for injuries to your own workers. Read the exclusions and conditions in your own wording, because insurers word these sections differently.
+
+There is also a link between this research and your premiums over time. A business that hears about problems early, fixes them and keeps a simple record of what it did is in a much stronger position if an incident is investigated, and is less likely to have the incident in the first place. Good engagement does not replace cover, but it reduces the chance you will need it.
+
+## Simple Ways to Get the Crew Talking
+
+WorkSafe's guidelines describe a toolbox talk as a short informal group meeting or discussion about a specific health or safety issue or topic. They suggest encouraging workers to pick the topics. A few habits that work on small sites:
+
+- Start each new job or stage with a five-minute walk-through and ask, "What could hurt someone here?"
+- Ask a different person each week to choose the toolbox topic.
+- Write down every concern raised, what you did about it and when, even in a notebook or a phone note.
+- Close the loop: tell the person who raised it what changed, or why it did not.
+- Include subcontractors and labour hire staff in the conversation, not just your own employees.
+- After the summer break, run a restart talk before anyone climbs, digs or powers up.
+
+## Changes Coming in April 2027
+
+The Act is changing. On 30 November WorkSafe said its <a href="https://www.worksafe.govt.nz/about-us/news-and-media/hswa-amendments-guidance-package-now-complete/" target="_blank" rel="noopener" class="text-orange-700 underline">guidance package on the amendments</a> is now complete, and that businesses can use it to prepare for 1 April 2027. We explain the main changes for small operators in <a href="/blog/health-safety-law-changes-april-2027-small-tradies/" class="text-orange-700 underline">Health and Safety Law Changes From April 2027</a>. Whatever the new rules settle, a crew that speaks up and an owner who acts on it will be better placed under them.
+
+## Key Takeaways
+
+- WorkSafe's December 2026 research found 61% of employers but only 31% of workers say risks are always discussed openly and helpfully.
+- In construction, 67% of workers say changes followed an issue they raised, down 13 points.
+- Every business must engage with its workers on health and safety, whatever its size.
+- Fines under the Act cannot be insured. Reparation can be, depending on your policy wording.
+
+If your crew, your subcontractors or your type of work has changed this year, it is worth checking your liability cover still fits. <a href="/contact/" class="text-orange-700 underline">Get a Quote</a> and have your cover reviewed before the new year starts.`,
   },
 ]
 
