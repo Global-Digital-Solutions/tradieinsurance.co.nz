@@ -70,84 +70,97 @@ Tell us your trade, the size of your business and the cover you are interested i
   },
   {
     slug: 'builder-insurance-checklist-nz',
-    title: 'Builder Insurance Checklist: Fully Covered for 2026?',
-    excerpt: 'A practical checklist for NZ builders to ensure their insurance package covers every risk — from public liability to professional indemnity.',
+    title: 'Builder Insurance Checklist: Is Your Cover Complete?',
+    excerpt: 'A practical checklist for builders to test whether their insurance matches their contracts, their legal obligations and the work they actually do, from public liability to statutory liability.',
     category: 'Checklist',
-    readTime: '6 min read',
-    date: '2026-04-28',
+    readTime: '7 min read',
+    date: '2026-12-21',
     author: 'TradieInsurance Editorial',
     image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80',
     content: `## The Builder Insurance Checklist
 
-Building is one of the most exposed trades from an insurance perspective. Long-tail liability for structural defects, on-site injury risks, employee obligations, and the complexity of building contracts all create insurance requirements that go well beyond a basic public liability policy.
+Building is one of the most exposed trades from an insurance point of view. Liability for defects can follow you for years, sites carry serious injury risks, and building contracts often set out exactly what cover you must hold. A basic public liability policy rarely deals with all of that on its own.
 
-Use this checklist to audit your current cover and identify any gaps before your next renewal.
+Use this checklist to test your current cover against your contracts and your legal obligations before your next renewal. It is a set of questions to work through, not a recommendation for any particular policy or limit.
 
-## Checklist Item 1: Public Liability Insurance
+## Item 1: Your Disclosure Statement and Your Insurance
 
-**Do you have it?** Yes / No / Check policy
+If you contract directly with a homeowner for residential building work costing $30,000 or more (including GST), you must provide a written contract. MBIE's guidance for contractors, <a href="https://www.building.govt.nz/getting-started/your-rights-and-obligations/builder-and-designer-rights-and-obligations/contractors-do-your-homework/before-building-work-starts" target="_blank" rel="noopener" class="text-orange-700 underline">Before building work starts</a>, also requires a consumer protection checklist and a disclosure statement before the contract is signed.
 
-Public liability is non-negotiable for NZ builders. Check:
+The disclosure statement must include information about the insurance policies you have, or intend to have, for the building work, including the amount of cover and any relevant exclusions. It must also cover any guarantees or warranties you offer. MBIE suggests contacting your insurer for a copy of your insurance certificate to help complete it.
 
-- What is your current limit? (NZ$1M, $2M, $5M, $10M, $20M?)
-- Does it cover all the types of work you do? (Residential, commercial, structural, fitout)
-- Are subcontractors covered, or do they need their own policy?
-- Does it include products liability for materials you supply?
-- Is there a contract works extension or is contract works separate?
-
-**Minimum recommended:** NZ$2M for residential; NZ$5M–$10M for commercial.
-
-## Checklist Item 2: Contract Works Insurance
-
-Contract works (also called "construction all-risks") covers the works themselves while under construction — the partially built structure, materials on site, and temporary structures. It is separate from public liability and often overlooked.
-
-Without contract works cover, fire, storm, vandalism, or accidental damage to the partially built structure is uninsured. Check whether your building contracts require you to hold this or whether the principal or homeowner is responsible.
-
-## Checklist Item 3: Professional Indemnity (if applicable)
-
-If you are a Licensed Building Practitioner (LBP) or if you provide any design, specification, or technical advice services, professional indemnity (PI) is important. PI covers claims arising from errors in your professional advice or certification.
+The penalties are real. MBIE's page states that you can be fined $2,000 for not supplying the checklist or disclosure statement when required, $2,000 for not having a required written contract, and up to $50,000 on conviction for knowingly giving false or misleading information or leaving out required information.
 
 Check:
-- Are you an LBP or do you certify building work?
-- Do you provide design or engineering input?
-- Do your contracts include a PI requirement?
 
-## Checklist Item 4: Statutory Liability
+- Does what you tell homeowners about your cover match your current policy schedule?
+- Have you listed the exclusions that matter, not just the limits?
+- When you renew or change insurer, do you update your disclosure statement?
 
-Health and safety compliance is a legal obligation, and WorkSafe NZ prosecutions of builders are not uncommon. Statutory liability covers your legal defence costs and fines (where insurable) if you are prosecuted for an unintentional breach of legislation.
+## Item 2: Public Liability
 
-This is particularly important if you employ staff or manage subcontractors.
+Public liability responds to claims that your work injured someone or damaged their property, such as a neighbour's fence or a client's existing house. Check:
 
-## Checklist Item 5: Tools and Equipment
+- What limit do your contracts ask for? Many principal contractors and commercial clients set a minimum in the contract, so check the figure rather than relying on a rule of thumb.
+- Does the policy cover all the work you do: residential, commercial, structural or fit-out?
+- Are your subcontractors covered by your policy, or do they need their own?
+- Does it include products liability for materials you supply?
 
-- Are all your tools and equipment listed on your policy at correct replacement values?
-- Does cover extend to tools in your vehicle, on site, and at home?
-- Is cover on a new-for-old basis?
-- Is there an excess that makes smaller claims uneconomical to lodge?
+Our guide to <a href="/blog/public-liability-tradies-explained/" class="text-orange-700 underline">public liability for tradies</a> covers limits, exclusions and common claim scenarios.
 
-## Checklist Item 6: Commercial Vehicle
+## Item 3: Contract Works
 
-- Is your work ute or van insured for business use?
-- Does your policy cover goods in transit?
-- Are tools in the vehicle covered under the vehicle policy or separately?
-- Do you have fleet cover if you operate multiple vehicles?
+Contract works insurance covers the works themselves while they are being built: the partly built structure, materials on site and temporary works. It is separate from public liability and often overlooked.
 
-## Checklist Item 7: Income Protection
+MBIE's guidance for homeowners on <a href="https://www.building.govt.nz/projects-and-consents/why-contracts-are-valuable/contracts-for-your-building-project" target="_blank" rel="noopener" class="text-orange-700 underline">contracts for a building project</a> tells them to make sure any insurance policies, and who has cover, are written into the contract. Check whether each contract makes you or the owner responsible for insuring the works, and that your cover matches. Our <a href="/blog/contract-works-insurance-nz-tradies/" class="text-orange-700 underline">contract works guide</a> goes into more detail.
 
-- If you were unable to work for 3 months due to illness or injury, could your household and business survive financially?
-- Does your income protection cover both injury AND illness?
-- What is your waiting period before benefits start?
-- Is your sum insured (benefit amount) still appropriate given your current income?
+## Item 4: Defects and the Implied Warranties
 
-## Checklist Item 8: Employer Liability (if applicable)
+Residential building work comes with implied warranties set by law. MBIE's page on <a href="https://www.building.govt.nz/projects-and-consents/why-contracts-are-valuable/implied-warranties-and-defects" target="_blank" rel="noopener" class="text-orange-700 underline">implied warranties and defects</a> explains that they apply for up to 10 years regardless of whether there is a written contract or what its terms are, and regardless of the cost of the project. They include doing the work properly, competently and in line with the consented plans, using suitable materials, and complying with the Building Act and Building Code.
 
-If you employ staff, you need to consider employer liability insurance. This covers claims made by employees for work-related injuries that fall outside ACC (such as mental health claims or injuries where negligence is alleged). This is separate from ACC levies.
+There is also a 12-month defect repair period. If defects emerge within 12 months of the completed build date, the builder has an obligation to fix them.
 
-## Getting a Policy Review
+Read how your liability wording deals with the cost of putting right your own faulty work, as opposed to damage that work causes to other property, so you know which costs you would carry yourself. Our article on <a href="/blog/other-trades-defective-workmanship-cover/" class="text-orange-700 underline">when another trade's mistake lands on you</a> looks at this from the other side, and our guide to the <a href="/blog/building-amendment-bill-liability-insurance-2026/" class="text-orange-700 underline">Building Amendment Bill</a> explains the changes to liability.
 
-If you have identified any gaps in this checklist, the next step is a review with a specialist broker. A broker can assess your contracts, your risk profile, and your current policies to identify gaps and recommend cost-effective solutions.
+## Item 5: Licensed Building Practitioner Work
 
-Use our service to connect with a licensed builder insurance specialist today.`,
+MBIE's contractor guidance explains that restricted building work, which involves or affects the primary structure or weathertightness of a home, or fire safety design in some multi-unit buildings, must be done or supervised by a Licensed Building Practitioner in the appropriate licence class. Each LBP who carries out or supervises it must provide a record of work to the homeowner and the council on completion, and a person can be fined up to $50,000 if convicted of that offence.
+
+If you are an LBP, or you give design, specification or technical advice, check whether a complaint or claim about that advice would fall under your liability policy or would need <a href="/types/professional-indemnity/" class="text-orange-700 underline">professional indemnity</a> cover.
+
+## Item 6: Statutory Liability
+
+A serious incident on site can lead to a health and safety prosecution. <a href="/types/statutory-liability/" class="text-orange-700 underline">Statutory liability cover</a> can respond to legal defence costs and, depending on the wording, to reparation where that is lawful to insure.
+
+It cannot pay fines under the Health and Safety at Work Act. WorkSafe's <a href="https://www.worksafe.govt.nz/managing-health-and-safety/getting-started/introduction-hswa-special-guide/" target="_blank" rel="noopener" class="text-orange-700 underline">introduction to the Act</a> explains that insurance policies cannot be used to pay fines or infringement fees under the Act, and that it is an offence to offer or enter into a policy that would. Insurance can be used for reparation ordered by a court. WorkSafe's <a href="https://www.worksafe.govt.nz/managing-health-and-safety/getting-started/understanding-the-law/offences-and-penalties-under-the-health-and-safety-at-work-act-2015/" target="_blank" rel="noopener" class="text-orange-700 underline">penalties table</a> puts the maximum fine for failing to comply with a duty at $100,000 for an individual PCBU and $500,000 for a company.
+
+## Item 7: Tools and Equipment
+
+- Are your tools and equipment insured at what it would cost to replace them today?
+- Does cover apply in your vehicle, on site and at home, and what conditions apply to locked vehicles and overnight storage?
+- Is the excess set at a level that still makes sense for the claims you are most likely to make?
+
+See our <a href="/blog/tool-insurance-nz-guide/" class="text-orange-700 underline">tool insurance guide</a> for more.
+
+## Item 8: Vehicles
+
+- Is your ute or van insured for business use?
+- Are tools carried in the vehicle covered under the vehicle policy, a tools policy, or neither?
+- If you run several vehicles, are they all on the right policy?
+
+Our <a href="/blog/tradie-vehicle-insurance-nz/" class="text-orange-700 underline">commercial vehicle guide</a> covers the details.
+
+## Item 9: Your Own Income
+
+- If you could not work for three months, could your household and business keep going?
+- Does your cover respond to illness as well as injury?
+- How long is the waiting period before payments start, and is the benefit still in line with your income?
+
+Our guide on <a href="/blog/income-protection-self-employed-nz/" class="text-orange-700 underline">income protection for tradies</a> explains how private cover sits alongside ACC.
+
+## Getting Your Cover Reviewed
+
+If this checklist has turned up gaps, or your disclosure statement no longer matches your policy, it is worth having your cover looked at before your next job starts. <a href="/contact/" class="text-orange-700 underline">Get a Quote</a> and have your cover reviewed.`,
   },
   {
     slug: 'public-liability-tradies-explained',
@@ -3072,6 +3085,100 @@ The Act is changing. On 30 November WorkSafe said its <a href="https://www.works
 - Fines under the Act cannot be insured. Reparation can be, depending on your policy wording.
 
 If your crew, your subcontractors or your type of work has changed this year, it is worth checking your liability cover still fits. <a href="/contact/" class="text-orange-700 underline">Get a Quote</a> and have your cover reviewed before the new year starts.`,
+  },
+  {
+    slug: 'notifiable-events-holiday-break-tradies-2026',
+    title: 'Serious Incident Over the Break? What to Notify and When',
+    excerpt: 'If someone is badly hurt on your job over the holidays, the law still expects WorkSafe to be told fast. Here is what counts as a notifiable event, how to report it when offices are closed, and how your insurance fits.',
+    category: 'Safety',
+    readTime: '7 min read',
+    date: '2026-12-21',
+    author: 'TradieInsurance Editorial',
+    image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80',
+    content: `## Accidents Do Not Take a Holiday
+
+The Christmas and New Year period is when many trade businesses slow down, but plenty of work carries on. Emergency callouts, holiday-home jobs, rushed finishes and early January restarts all happen while offices are closed and the usual people are away.
+
+WorkSafe has not slowed down either. On 15 December 2026 it said it is <a href="https://www.worksafe.govt.nz/about-us/news-and-media/fall-risk-visits-continue-on-residential-building-sites/" target="_blank" rel="noopener" class="text-orange-700 underline">extending its proactive visits to residential building sites through to March 2027</a>, after 400 site visits since October. The same release says falls kill on average 4 people a year, seriously injure 100 and cause around 1,000 injuries that keep workers off the job for more than a week, and that around 40% of these falls happen in construction. The problems inspectors keep finding are fixed scaffolding, poor edge protection and unsafe openings in floors, including voids and stairwells.
+
+If the worst happens on one of your jobs over the break, the first hour matters. This guide explains what has to be reported, how to reach WorkSafe when it is running reduced hours, and how your insurance is likely to be involved.
+
+## What Counts as a Notifiable Event
+
+WorkSafe's guide to <a href="https://www.worksafe.govt.nz/notifications/what-events-need-to-be-notified/" target="_blank" rel="noopener" class="text-orange-700 underline">what events need to be notified</a> says a notifiable event is a death, a notifiable injury or illness, or a notifiable incident.
+
+A notifiable injury or illness is broader than many people expect. WorkSafe states that all injuries or illnesses that require, or would usually require, a person to be admitted to hospital for immediate treatment are notifiable. Its list also includes amputations, serious head, eye and spinal injuries, serious burns, and loss of bodily function, for example through electric shock. From 1 April 2027 the meaning of immediate treatment is being broadened to include treatment by a nurse practitioner.
+
+A notifiable incident is an unplanned or uncontrolled work-related incident that exposes workers or others to a serious risk from immediate or imminent exposure to a hazard, even if nobody is hurt. The examples most relevant to tradies include:
+
+- an electric shock from anything that could cause a lethal shock
+- an implosion, explosion or fire
+- the fall or release from height of any plant, substance or thing
+- the collapse or partial collapse of a structure
+- the collapse or failure of an excavation or the shoring supporting it
+- the escape of a substance, gas, steam or pressurised substance
+
+That means a scaffold that partly collapses overnight, a trench wall that gives way, or a load dropped from a hoist can be notifiable on its own, with no injury at all.
+
+## Who Has to Notify, and How Fast
+
+The duty sits with the business. Section 56 of the <a href="https://www.legislation.govt.nz/act/public/2015/0070/latest/DLM6544144.html" target="_blank" rel="noopener" class="text-orange-700 underline">Health and Safety at Work Act 2015</a> says a PCBU must, as soon as possible after becoming aware that a notifiable event arising out of its work has occurred, ensure that the regulator is notified. Notice may be given by phone or in writing, including by email, and must be given by the fastest possible means in the circumstances. If the regulator asks, written notice must follow within 48 hours.
+
+Failing to notify is an offence in its own right. Under the same section the maximum fine is $10,000 for an individual and $50,000 for any other person, such as a company.
+
+On shared sites, WorkSafe's guidance says one PCBU should be nominated to make the notification, but all PCBUs are responsible for making sure it is made. Agree before the break who will do it if something happens on a job with several trades or a main contractor. Do not assume someone else has rung.
+
+## Reaching WorkSafe When Offices Are Closed
+
+On 17 December WorkSafe announced <a href="https://www.worksafe.govt.nz/about-us/news-and-media/" target="_blank" rel="noopener" class="text-orange-700 underline">reduced holiday hours for notifications and general enquiries</a>. Check the notice for the exact dates before you close up.
+
+WorkSafe's <a href="https://www.worksafe.govt.nz/notifications/notify-worksafe/" target="_blank" rel="noopener" class="text-orange-700 underline">Notify WorkSafe page</a> sets out how reporting works outside business hours, which are Monday to Friday, 8.30am to 5pm, excluding public holidays:
+
+- In an emergency, phone 111 first.
+- If there has been a death, call WorkSafe immediately on 0800 030 040, which is staffed 24/7 for this.
+- After hours, if you are reporting a serious injury, illness or incident that needs immediate attention, call 0800 030 040 and select option 2 or option 3.
+- For other matters, use the online notification form, and WorkSafe will attend to it the next business day.
+
+Put 0800 030 040 in every crew member's phone and on the site board before the break. The person who finds an incident on 2 January may not be the person who usually handles paperwork.
+
+## Leave the Scene Alone
+
+WorkSafe's guidance says the business must take all reasonable steps to make sure the site of a notifiable event is not disturbed until an inspector gives permission. There are exceptions, including helping an injured person and making the site safe. Beyond that, do not tidy up, move plant or start repairs.
+
+You must also keep a record of every notifiable event for at least five years from the date the regulator was notified. A simple record made on the day, with photos, names, times and what was done, is valuable later, both for WorkSafe and for any claim.
+
+## How Your Insurance Responds After a Serious Incident
+
+A notifiable event can lead to an investigation, a prosecution and a claim from someone who was hurt or whose property was damaged. Different policies, and some things no policy can touch, come into play.
+
+Start with your insurer. Notifying WorkSafe does not notify your insurer, and the reverse is also true. Read the claims section of your own wording now, while things are quiet. Look for any condition about how quickly you must tell the insurer about an incident that could lead to a claim, and whether you may admit liability or agree to pay anything without the insurer's consent.
+
+<a href="/types/statutory-liability/" class="text-orange-700 underline">Statutory liability cover</a> is the policy usually aimed at prosecutions. Depending on the wording, it can respond to legal defence costs and to reparation where that is lawful to insure. WorkSafe's <a href="https://www.worksafe.govt.nz/managing-health-and-safety/getting-started/introduction-hswa-special-guide/" target="_blank" rel="noopener" class="text-orange-700 underline">introduction to the Act</a> explains that insurance cannot be used to pay fines or infringement fees under the Act, and that it is an offence to offer or enter into a policy that would. It also says insurance can be used to make reparation payments ordered by a court. So a fine for failing to notify, or for a breach that caused the incident, comes out of the business.
+
+The stakes are high. WorkSafe's <a href="https://www.worksafe.govt.nz/managing-health-and-safety/getting-started/understanding-the-law/offences-and-penalties-under-the-health-and-safety-at-work-act-2015/" target="_blank" rel="noopener" class="text-orange-700 underline">penalties table</a> puts the maximum fine for failing to comply with a duty at $100,000 for an individual PCBU, such as a self-employed tradie, and $500,000 for a company, rising to $300,000 and $1.5 million where the failure exposes someone to a risk of death or serious injury.
+
+<a href="/types/public-liability/" class="text-orange-700 underline">Public liability</a> is a separate policy, aimed at injury to members of the public and damage to their property, such as a neighbour's car hit by a falling load. It is generally not designed for injuries to your own workers. If a collapse damages the works themselves, any cover would usually come from contract works insurance, which our <a href="/blog/contract-works-insurance-nz-tradies/" class="text-orange-700 underline">contract works guide</a> explains.
+
+## A Simple Pre-Break Checklist
+
+- Save 0800 030 040 in every phone and display it on site.
+- Agree with the main contractor and other trades who notifies WorkSafe if something happens.
+- Write down your insurer's claims contact and policy numbers and keep them with the site file.
+- Brief anyone working through the break on what counts as notifiable, especially incidents with no injury.
+- Make sure scaffolds, edge protection and floor openings are secure before you leave, as our <a href="/blog/summer-shutdown-site-security-tradies-2026/" class="text-orange-700 underline">summer shutdown guide</a> covers.
+- Keep a notebook or phone note for recording any incident, with photos, times and names.
+
+The rules are changing on 1 April 2027, including a new code of practice on roles at residential sites. Our guides to <a href="/blog/residential-construction-acop-roles-2027/" class="text-orange-700 underline">the residential site code</a> and <a href="/blog/health-safety-law-changes-april-2027-small-tradies/" class="text-orange-700 underline">the April 2027 law changes</a> explain what is coming.
+
+## Key Takeaways
+
+- A death, a hospital-level injury or illness, or a dangerous incident with no injury can all be notifiable.
+- The business must notify WorkSafe as soon as possible, by the fastest means. Failing to do so can carry a fine of up to $50,000 for a company.
+- After hours, call 0800 030 040 for a death, serious injury or incident needing immediate attention. Phone 111 first in an emergency.
+- Notifying WorkSafe does not notify your insurer. Check the claims conditions in your wording.
+- Fines under the Act cannot be insured. Defence costs and reparation may be, depending on your statutory liability wording.
+
+If you are not sure your liability cover would respond to a serious incident on site, now is a good time to check before the new year. <a href="/contact/" class="text-orange-700 underline">Get a Quote</a> and have your cover reviewed.`,
   },
 ]
 
